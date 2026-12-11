@@ -95,7 +95,7 @@ fun JuegoTresEnRaya(modifier: Modifier = Modifier) {
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Tic Tac Toe",
+            text = "TicTacToe",
             style = MaterialTheme.typography.headlineLarge,
             fontWeight = FontWeight.ExtraBold,
             color = MaterialTheme.colorScheme.onBackground
