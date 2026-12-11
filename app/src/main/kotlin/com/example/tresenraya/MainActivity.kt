@@ -68,6 +68,9 @@ class MainActivity : ComponentActivity() {
  * Pantalla principal del juego Tres en Raya.
  * Centraliza el estado (State Hoisting) y coordina el marcador, estado, tablero y reinicio.
  */
+
+// este es el cerebro de la pantalla, aquí están las variables
+
 @Composable
 fun JuegoTresEnRaya(modifier: Modifier = Modifier) {
     // Estados principales de la ronda actual
@@ -92,7 +95,7 @@ fun JuegoTresEnRaya(modifier: Modifier = Modifier) {
         verticalArrangement = Arrangement.Center
     ) {
         Text(
-            text = "Tres en Raya",
+            text = "Tic Tac Toe",
             style = MaterialTheme.typography.headlineLarge,
             fontWeight = FontWeight.ExtraBold,
             color = MaterialTheme.colorScheme.onBackground
@@ -347,7 +350,7 @@ fun CasillaTablero(
 
     Button(
         onClick = onClick,
-        enabled = habilitada,
+        enabled = habilitada, // esto es para desactivar el click en la casilla cuando ya es seleccionda
         modifier = modifier,
         shape = RoundedCornerShape(16.dp),
         contentPadding = PaddingValues(0.dp),
